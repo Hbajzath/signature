@@ -85,11 +85,290 @@ var BANNERS = [
  * Anyone not listed still gets a signature with their Outlook name and email.
  */
 var STAFF = {
+  "abrown@gseng.com.au": {
+    name: "Andrew Brown",
+    title: "Director | Principal Civil & Environmental Engineer",
+    phone: "",
+    mobile: "0407 780 100",
+    showMobile: true,
+    signOff: "Cheers,",
+    extraLine: ""
+  },
+  "amonteath@gseng.com.au": {
+    name: "Andrew Monteath",
+    title: "Senior Civil Engineer",
+    phone: "",
+    mobile: "0408 380 238",
+    showMobile: true,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "ajones@gseng.com.au": {
+    name: "Austin Jones",
+    title: "Undergraduate Civil Engineer",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "bclark@gseng.com.au": {
+    name: "Ben Clark",
+    title: "Director | Principal Civil Engineer",
+    phone: "",
+    mobile: "0405 534 055",
+    showMobile: true,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "bbalcombe@gseng.com.au": {
+    name: "Brittany Balcombe",
+    title: "Principal Civil & Environmental Engineer",
+    phone: "",
+    mobile: "0432 806 753",
+    showMobile: true,
+    signOff: "Thanks,",
+    extraLine: ""
+  },
+  "cwalker-healion@gseng.com.au": {
+    name: "Ciaran Walker Healion",
+    title: "Senior Civil Draftsperson",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "",
+    extraLine: ""
+  },
+  "dhall@gseng.com.au": {
+    name: "Daniel Hall",
+    title: "Senior Civil Draftsperson",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "dnicol@gseng.com.au": {
+    name: "Danielle Nicol",
+    title: "Civil & Environmental Engineer",
+    phone: "",
+    mobile: "0447 174 088",
+    showMobile: true,
+    signOff: "Thanks,",
+    extraLine: ""
+  },
+  "djarvis@gseng.com.au": {
+    name: "Dean Jarvis",
+    title: "Principal Civil Engineer",
+    phone: "",
+    mobile: "0409 741 813",
+    showMobile: true,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "edoolan@gseng.com.au": {
+    name: "Emma Doolan",
+    title: "Civil Engineer",
+    phone: "",
+    mobile: "0458 422 904",
+    showMobile: true,
+    signOff: "Cheers,",
+    extraLine: ""
+  },
   "hbajzath@gseng.com.au": {
     name: "Holly Bajzath",
     title: "Business Support | Office Coordinator",
     phone: "",
     mobile: "0434 033 499",
+    showMobile: true,
+    signOff: "Cheers,",
+    extraLine: ""
+  },
+  "jbevitt@gseng.com.au": {
+    name: "Jack Bevitt",
+    title: "Civil Designer",
+    phone: "",
+    mobile: "0412 354 005",
+    showMobile: true,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "jkind@gseng.com.au": {
+    name: "Jack Kind",
+    title: "Civil Draftsperson",
+    phone: "",
+    mobile: "0431 214 221",
+    showMobile: true,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "jryall@gseng.com.au": {
+    name: "James Ryall",
+    title: "Civil Draftsperson",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "jbuchanan@gseng.com.au": {
+    name: "Jed Buchanan",
+    title: "Civil Engineer",
+    phone: "",
+    mobile: "0467 027 386",
+    showMobile: true,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "jpusmaz@gseng.com.au": {
+    name: "Jo Pusmaz",
+    title: "Bookkeeper",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Thanks,",
+    extraLine: ""
+  },
+  "jhoey@gseng.com.au": {
+    name: "Jordan Hoey",
+    title: "Principal Civil Engineer",
+    phone: "",
+    mobile: "0401 915 000",
+    showMobile: true,
+    signOff: "Thanks,",
+    extraLine: ""
+  },
+  "kboersma@gseng.com.au": {
+    name: "Kaatje Boersma",
+    title: "Civil Engineer",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "lduggan@gseng.com.au": {
+    name: "Lach Duggan",
+    title: "Undergraduate Civil Engineer",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "lbrest@gseng.com.au": {
+    name: "Laura Brest",
+    title: "Business Support Lead",
+    phone: "",
+    mobile: "0411 696 304",
+    showMobile: true,
+    signOff: "Cheers,",
+    extraLine: ""
+  },
+  "mdawber@gseng.com.au": {
+    name: "Matthew Dawber",
+    title: "Trainee Civil Draftsperson",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Thanks,",
+    extraLine: ""
+  },
+  "ominett@gseng.com.au": {
+    name: "Olivier Minett",
+    title: "Undergraduate Engineer",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "relnaggar@gseng.com.au": {
+    name: "Ramy Elnaggar",
+    title: "Trainee Civil Draftsperson",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "rhutchison@gseng.com.au": {
+    name: "Reece Hutchison",
+    title: "Civil Draftsperson",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "smurphy@gseng.com.au": {
+    name: "Sam Murphy",
+    title: "Undergraduate Civil & Environmental Engineer",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "sspurr@gseng.com.au": {
+    name: "Shane Spurr",
+    title: "Civil Engineer",
+    phone: "",
+    mobile: "0402 762 213",
+    showMobile: true,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "scroft@gseng.com.au": {
+    name: "Sophie Croft",
+    title: "Civil Engineer",
+    phone: "",
+    mobile: "0421 064 130",
+    showMobile: true,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "tsquires@gseng.com.au": {
+    name: "Tanya Squires",
+    title: "Senior Civil Designer",
+    phone: "",
+    mobile: "0418 970 766",
+    showMobile: true,
+    signOff: "Kind regards,",
+    extraLine: ""
+  },
+  "wday@gseng.com.au": {
+    name: "Will Day",
+    title: "Civil Engineer",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "wcrittenden@gseng.com.au": {
+    name: "William Crittenden",
+    title: "Civil Designer",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "ypongpinyosak@gseng.com.au": {
+    name: "Yotin Pongpinyosak",
+    title: "Civil Engineer",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Regards,",
+    extraLine: ""
+  },
+  "zjames@gseng.com.au": {
+    name: "Zenita James",
+    title: "Executive Assistant to Andrew Brown",
+    phone: "",
+    mobile: "0493 164 569",
     showMobile: true,
     signOff: "Cheers,",
     extraLine: ""
