@@ -24,7 +24,7 @@ var SETTINGS = {
   websiteUrl: "https://www.groundswellengineers.com.au",
   address: "54 Hudson Street, Hamilton NSW",
 
-  logoFile: "assets/logo.png",
+  logoFile: "logo.png",
   logoWidth: 341,          // pixels, as shown in the email
   logoHeight: 62,
 
@@ -46,9 +46,9 @@ var SETTINGS = {
 /* ============================== 2. BANNERS =============================== */
 /*
  * A banner shows under the logo between its start and end dates (inclusive).
- * Put the image in the assets/banners folder first (600 px wide works well).
+ * Upload the image to the GitHub repository first (600 px wide works well).
  *
- *   image:          file name inside assets/banners
+ *   image:          the image file name as uploaded to GitHub
  *   start / end:    "YYYY-MM-DD"
  *   link:           web page the banner opens when clicked ("" for none)
  *   alt:            text shown if images are blocked
@@ -445,7 +445,7 @@ function gsBuildSignature(person, email, isReply) {
   var banners = gsActiveBanners(email, isReply);
   for (var i = 0; i < banners.length; i++) {
     var b = banners[i], w = b.width || 600;
-    var img = '<img src="' + gsUrl("assets/banners/" + b.image) + '" width="' + w + '" alt="' + gsEscape(b.alt || "") + '" style="display:block;border:0;width:' + w + 'px;max-width:100%;height:auto;">';
+    var img = '<img src="' + gsUrl(b.image) + '" width="' + w + '" alt="' + gsEscape(b.alt || "") + '" style="display:block;border:0;width:' + w + 'px;max-width:100%;height:auto;">';
     if (b.link) img = '<a href="' + gsEscape(b.link) + '">' + img + "</a>";
     h += '<tr><td colspan="2" style="padding:10px 0 0 0;">' + img + "</td></tr>";
   }
