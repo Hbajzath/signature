@@ -17,7 +17,7 @@
 /* ============================== 1. SETTINGS ============================== */
 var SETTINGS = {
   // Where these files are hosted (no slash on the end). Filled in at setup.
-  baseUrl: "https://REPLACE-ME.github.io/signature",
+  baseUrl: "https://hbajzath.github.io/signature",
 
   officePhone: "02 4070 9191",
   websiteText: "GroundswellEngineers.com.au",

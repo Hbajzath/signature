@@ -10,11 +10,11 @@
   <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="Groundswell Signatures"/>
   <Description DefaultValue="Adds the Groundswell Engineers email signature to new emails, replies and forwards."/>
-  <IconUrl DefaultValue="https://REPLACE-ME.github.io/signature/assets/icon-64.png"/>
-  <HighResolutionIconUrl DefaultValue="https://REPLACE-ME.github.io/signature/assets/icon-128.png"/>
+  <IconUrl DefaultValue="https://hbajzath.github.io/signature/assets/icon-64.png"/>
+  <HighResolutionIconUrl DefaultValue="https://hbajzath.github.io/signature/assets/icon-128.png"/>
   <SupportUrl DefaultValue="https://www.groundswellengineers.com.au"/>
   <AppDomains>
-    <AppDomain>https://REPLACE-ME.github.io</AppDomain>
+    <AppDomain>https://hbajzath.github.io</AppDomain>
   </AppDomains>
   <Hosts>
     <Host Name="Mailbox"/>
@@ -27,7 +27,7 @@
   <FormSettings>
     <Form xsi:type="ItemRead">
       <DesktopSettings>
-        <SourceLocation DefaultValue="https://REPLACE-ME.github.io/signature/commands.html"/>
+        <SourceLocation DefaultValue="https://hbajzath.github.io/signature/commands.html"/>
         <RequestedHeight>250</RequestedHeight>
       </DesktopSettings>
     </Form>
@@ -78,14 +78,14 @@
       </Hosts>
       <Resources>
         <bt:Images>
-          <bt:Image id="Icon.16x16" DefaultValue="https://REPLACE-ME.github.io/signature/assets/icon-16.png"/>
-          <bt:Image id="Icon.32x32" DefaultValue="https://REPLACE-ME.github.io/signature/assets/icon-32.png"/>
-          <bt:Image id="Icon.80x80" DefaultValue="https://REPLACE-ME.github.io/signature/assets/icon-80.png"/>
+          <bt:Image id="Icon.16x16" DefaultValue="https://hbajzath.github.io/signature/assets/icon-16.png"/>
+          <bt:Image id="Icon.32x32" DefaultValue="https://hbajzath.github.io/signature/assets/icon-32.png"/>
+          <bt:Image id="Icon.80x80" DefaultValue="https://hbajzath.github.io/signature/assets/icon-80.png"/>
         </bt:Images>
         <bt:Urls>
-          <bt:Url id="Commands.Url" DefaultValue="https://REPLACE-ME.github.io/signature/commands.html"/>
-          <bt:Url id="WebViewRuntime.Url" DefaultValue="https://REPLACE-ME.github.io/signature/commands.html"/>
-          <bt:Url id="JSRuntime.Url" DefaultValue="https://REPLACE-ME.github.io/signature/launchevent.js"/>
+          <bt:Url id="Commands.Url" DefaultValue="https://hbajzath.github.io/signature/commands.html"/>
+          <bt:Url id="WebViewRuntime.Url" DefaultValue="https://hbajzath.github.io/signature/commands.html"/>
+          <bt:Url id="JSRuntime.Url" DefaultValue="https://hbajzath.github.io/signature/launchevent.js"/>
         </bt:Urls>
       </Resources>
     </VersionOverrides>
