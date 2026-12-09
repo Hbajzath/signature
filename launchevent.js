@@ -420,7 +420,7 @@ function gsBuildSignature(person, email, isReply) {
   var S = SETTINGS, f = S.font, t = S.textColour, l = S.linkColour;
   var base = "font-family:" + f + ";font-size:11pt;line-height:1.35;color:" + t + ";";
   var lab = "font-family:" + f + ";font-size:11pt;color:" + t + ";padding:0 4px 0 0;vertical-align:top;white-space:nowrap;";
-  var val = "font-family:" + f + ";font-size:11pt;color:" + t + ";padding:0;vertical-align:top;white-space:nowrap;";
+  var val = "font-family:" + f + ";font-size:11pt;color:" + t + ";padding:0;vertical-align:top;";
   var a = "color:" + l + ";text-decoration:underline;";
   var phone = person.phone || S.officePhone;
 
@@ -440,12 +440,12 @@ function gsBuildSignature(person, email, isReply) {
   h += '<tr><td colspan="2" style="padding:0;">' + c + "</td></tr>";
   h += '<tr><td colspan="2" style="' + val + '"><a href="' + gsEscape(S.websiteUrl) + '" style="' + a + '">' + gsEscape(S.websiteText) + "</a></td></tr>";
   if (S.address) h += '<tr><td colspan="2" style="' + val + '">' + gsEscape(S.address) + "</td></tr>";
-  h += '<tr><td colspan="2" style="padding:6px 0 0 0;"><a href="' + gsEscape(S.websiteUrl) + '"><img src="' + gsUrl(S.logoFile) + '" width="' + S.logoWidth + '" height="' + S.logoHeight + '" alt="Groundswell Engineers" style="display:block;border:0;width:' + S.logoWidth + "px;height:" + S.logoHeight + 'px;"></a></td></tr>';
+  h += '<tr><td colspan="2" style="padding:6px 0 0 0;"><a href="' + gsEscape(S.websiteUrl) + '"><img src="' + gsUrl(S.logoFile) + '" width="' + S.logoWidth + '" height="' + S.logoHeight + '" alt="Groundswell Engineers" style="display:block;border:0;width:' + S.logoWidth + 'px;max-width:100%;height:auto;"></a></td></tr>';
 
   var banners = gsActiveBanners(email, isReply);
   for (var i = 0; i < banners.length; i++) {
     var b = banners[i], w = b.width || 600;
-    var img = '<img src="' + gsUrl(b.image) + '" width="' + w + '" alt="' + gsEscape(b.alt || "") + '" style="display:block;border:0;width:' + w + 'px;max-width:100%;height:auto;">';
+    var img = '<img src="' + gsUrl(b.image) + '" width="' + w + '" alt="' + gsEscape(b.alt || "") + '" style="display:block;border:0;width:100%;max-width:' + w + 'px;height:auto;">';
     if (b.link) img = '<a href="' + gsEscape(b.link) + '">' + img + "</a>";
     h += '<tr><td colspan="2" style="padding:10px 0 0 0;">' + img + "</td></tr>";
   }
