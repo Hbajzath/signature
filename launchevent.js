@@ -487,11 +487,21 @@ function onNewMessageComposeHandler(event) {
       });
     };
 
-    if (item.getComposeTypeAsync) {
-      item.getComposeTypeAsync(function (r) {
-        var type = r && r.status === Office.AsyncResultStatus.Succeeded && r.value ? r.value.composeType : "newMail";
-        insert(type === "reply" || type === "forward");
-      });
+    // On phones, insert straight away (no reply check) to keep it simple and fast.
+    // Elsewhere, check new vs reply, but never wait more than 3 seconds for the answer.
+    if (!isMobile && item.getComposeTypeAsync) {
+      var answered = false;
+      var timer = setTimeout(function () { if (!answered) { answered = true; insert(false); } }, 3000);
+      try {
+        item.getComposeTypeAsync(function (r) {
+          if (answered) return;
+          answered = true; clearTimeout(timer);
+          var type = r && r.status === Office.AsyncResultStatus.Succeeded && r.value ? r.value.composeType : "newMail";
+          insert(type === "reply" || type === "forward");
+        });
+      } catch (e2) {
+        if (!answered) { answered = true; clearTimeout(timer); insert(false); }
+      }
     } else {
       insert(false);
     }
