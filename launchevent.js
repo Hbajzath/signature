@@ -79,7 +79,8 @@ var BANNERS = [
  *   phone:       "" uses the office number above; or a direct line
  *   mobile:      mobile number ("" if none)
  *   showMobile:  true / false
- *   signOff:     e.g. "Kind regards," or "Cheers," – "" for none
+ *   signOff:     e.g. "Kind regards," or "Cheers," – "" for none.
+ *                Use \n for a second line, e.g. "Cheers,\nZen"
  *   extraLine:   optional line under the title (qualifications etc.) – "" for none
  *
  * Anyone not listed still gets a signature with their Outlook name and email.
@@ -370,7 +371,7 @@ var STAFF = {
     phone: "",
     mobile: "0493 164 569",
     showMobile: true,
-    signOff: "Cheers,",
+    signOff: "Cheers,\nZen",
     extraLine: ""
   },
 };
@@ -426,7 +427,7 @@ function gsBuildSignature(person, email, isReply, srcFor) {
   var phone = person.phone || S.officePhone;
 
   var h = '<div style="' + base + '">';
-  if (person.signOff) h += '<p style="margin:0 0 12pt 0;' + base + 'color:' + S.signOffColour + ';">' + gsEscape(person.signOff) + "</p>";
+  if (person.signOff) h += '<p style="margin:0 0 12pt 0;' + base + 'color:' + S.signOffColour + ';">' + gsEscape(person.signOff).replace(/\n/g, "<br>") + "</p>";
 
   h += '<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;' + base + '">';
   h += '<tr><td colspan="2" style="' + val + 'font-family:' + S.nameFont + ';font-weight:bold;">' + gsEscape(person.name) + "</td></tr>";
