@@ -82,6 +82,7 @@ var BANNERS = [
  *   signOff:     e.g. "Kind regards," or "Cheers," – "" for none.
  *                Use \n for a second line, e.g. "Cheers,\nZen"
  *   extraLine:   optional line under the title (qualifications etc.) – "" for none
+ *   turnedOff:   optional – add  turnedOff: true  to stop the add-in for that person
  *
  * Anyone not listed still gets a signature with their Outlook name and email.
  */
@@ -264,7 +265,8 @@ var STAFF = {
     mobile: "0411 696 304",
     showMobile: true,
     signOff: "Cheers,",
-    extraLine: ""
+    extraLine: "",
+    turnedOff: true   // Laura asked for no automatic signature (16 Dec 2026)
   },
   "mdawber@gseng.com.au": {
     name: "Matthew Dawber",
@@ -474,6 +476,7 @@ function onNewMessageComposeHandler(event) {
     var item = mailbox.item;
     var email = String(mailbox.userProfile.emailAddress || "").toLowerCase();
     var person = gsPersonFor(email, mailbox.userProfile.displayName);
+    if (person.turnedOff) { finish(); return; }   // this person manages their own signature
     var platform = Office.context.platform;
     var isMobile = platform === Office.PlatformType.Android || platform === Office.PlatformType.iOS;
 
