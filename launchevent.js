@@ -240,6 +240,15 @@ var STAFF = {
     signOff: "Thanks,",
     extraLine: ""
   },
+  "jterry@gseng.com.au": {
+    name: "Josh Terry",
+    title: "Flood Engineer",
+    phone: "",
+    mobile: "",
+    showMobile: false,
+    signOff: "Regards,",
+    extraLine: ""
+  },
   "kboersma@gseng.com.au": {
     name: "Kaatje Boersma",
     title: "Civil Engineer",
